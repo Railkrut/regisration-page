@@ -1,0 +1,176 @@
+@font-face {
+    font-family: NunitoBold;
+    src: url("../assets/fonts/Nunitobold.woff");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: NunitoBold, sans-serif;
+}
+
+body.popup-open {
+    overflow: hidden;
+}
+
+.main-container {
+    display: flex;
+
+}
+
+.main-logo {
+    position: absolute;
+    top: 27px;
+    left: calc(50% - 134px);
+    margin-bottom: 112px;
+}
+
+
+.left {
+    background: #FFFFFB;
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.right {
+    background: #F8F8FA;
+    width: 50%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.left__info {
+    margin:194px 85px 191px 0;
+    max-width: 452px;
+
+}
+
+.left__title {
+    font-size: 36px;
+    color: #000;
+    line-height: 56px;
+    margin-bottom: 7px;
+}
+
+.left__subtitle {
+    font-size: 22px;
+    line-height: 123%;
+    color: #636363;
+    margin-bottom: 67px;
+}
+
+.form__item {
+    display: flex;
+    flex-direction: column;
+    border-bottom: 1px solid #c6c6c4;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.form__label {
+    font-size: 16px;
+    line-height: 169%;
+    color: #c6c6c4;
+}
+
+.form__input {
+    border: 0;
+    background-color: transparent;
+    font-size: 20px;
+    line-height: 135%;
+    font-family: NunitoBold, sans-serif;
+    color: #323232;
+}
+
+.form__input:focus {
+    outline: none;
+}
+
+.form__item:last-child {
+    margin-bottom: 30px;
+}
+
+.form__checkbox {
+    display: flex;
+    align-items: center;
+}
+
+.form__checkbox-input {
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.form__checkbox-label {
+    font-size: 16px;
+    line-height: 169%;
+    color: #636363;
+}
+
+.btn {
+    font-size: 20px;
+    line-height: 135%;
+    color: #fff;
+    border-radius: 40px;
+    background: #dd3142;
+    border: 0;
+    display: flex;
+    justify-self: center;
+    padding: 23px 68px;
+    margin: 40px 0 44px 0;
+    cursor: pointer;
+}
+
+.form__login {
+    display: flex;
+    justify-self: center;
+    font-size: 16px;
+    line-height: 169%;
+    color: #636363;
+    text-decoration: none;
+}
+
+.right__image {
+    margin-left: 11px;
+}
+
+.password-control {
+    position: absolute;
+    bottom: 5px;
+    right: 6px;
+    display: block;
+    width: 20px;
+    height: 20px;
+    background-image: url(../assets/images/free-icon-eye-158746.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+.popup {
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    bottom: calc(50% - 240px);
+    left: calc(50% - 200px);
+    background: white;
+    padding: 20px;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.popup__message {
+    font-size: 24px;
+}
+
+.popup__btn {
+    padding: 23px calc(50% - 15px);
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>homeWorks</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/script.js"></script>
+</head>
+<body>
+<div class="main-container">
+    <img src="assets/images/homeWorks.svg" alt="logo" class="main-logo">
+    <div class="left">
+        <div class="left__info">
+            <h2 class="left__title">Get your free account</h2>
+            <div class="left__subtitle">
+                Try homeWorks BUSINESS free for 15 days. Downgrade to Basic (Free Forever) anytime.
+            </div>
+            <form method="post" class="form" id="form">
+                <div class="form__item remove">
+                    <label for="fullName" class="form__label">Full Name</label>
+                    <input type="text" id="fullName" class="form__input">
+                </div>
+                <div class="form__item">
+                    <label for="username" class="form__label">Your username</label>
+                    <input type="text" id="username" class="form__input">
+                </div>
+                <div class="form__item remove">
+                    <label for="E-mail" class="form__label">E-mail</label>
+                    <input type="email" id="E-mail" class="form__input">
+                </div>
+                <div class="form__item" id="form__item-password">
+                    <label for="Password" class="form__label">Password</label>
+                    <input type="password" id="Password" class="form__input">
+                    <a class="password-control"></a>
+                </div>
+                <div class="form__item remove" id="form__item-repeatPassword">
+                    <label for="repeatPassword" class="form__label">Repeat Password</label>
+                    <input type="password" id="repeatPassword" class="form__input">
+                    <a class="password-control"></a>
+                </div>
+                <div class="form__checkbox remove">
+                    <input type="checkbox" id="terms-agree" class="form__checkbox-input">
+                    <label for="terms-agree" class="form__checkbox-label">Agree to our Terms of Service and Privacy
+                        Statement</label>
+                </div>
+                <button type="submit" class="btn" id="btn">Sign Up</button>
+            </form>
+            <a href="#" class="form__login">Already have an account?</a>
+        </div>
+    </div>
+    <div class="right">
+        <div class="right__image">
+            <img src="assets/images/image.png" alt="rocket-image" class="right__img">
+        </div>
+    </div>
+</div>
+<div class="popup" id="popup">
+    <div class="popup__message">На вашу почту выслана ссылка, перейдите по ней, чтобы завершить регистрацию</div>
+    <button type="button" class="btn popup__btn" id="popup__btn">OK</button>
+</div>
+
+</body>
+</html>
